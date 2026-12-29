@@ -1,4 +1,11 @@
 {
-  "offset": 898939694,
-  "produkty": []
+  "offset": 898939695,
+  "produkty": [
+    {
+      "url": "https://www.zara.com/pl/pl/body-z-haftowanymi-kwiatami-p04493561.html",
+      "rozmiar": "86",
+      "nazwa": "BODY Z HAFTOWANYMI KWIATAMI",
+      "powiadomiono": true
+    }
+  ]
 }
