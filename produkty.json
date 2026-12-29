@@ -1,11 +1,17 @@
 {
-  "offset": 898939695,
+  "offset": 898939696,
   "produkty": [
     {
       "url": "https://www.zara.com/pl/pl/body-z-haftowanymi-kwiatami-p04493561.html",
       "rozmiar": "86",
       "nazwa": "BODY Z HAFTOWANYMI KWIATAMI",
       "powiadomiono": true
+    },
+    {
+      "url": "https://www.zara.com/pl/pl/koszulka-z-guzikami-p04424113.html",
+      "rozmiar": "M",
+      "nazwa": "KOSZULKA Z GUZIKAMI",
+      "powiadomiono": false
     }
   ]
 }
