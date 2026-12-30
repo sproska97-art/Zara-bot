@@ -1,5 +1,5 @@
 {
-  "offset": 898939701,
+  "offset": 898939703,
   "produkty": [
     {
       "url": "https://www.zara.com/pl/pl/body-z-haftowanymi-kwiatami-p04493561.html",
@@ -35,6 +35,18 @@
       "url": "https://www.zara.com/pl/pl/koszulka-z-nadrukiem-urodzinowym-p01716336.html",
       "rozmiar": "86",
       "nazwa": "https://www.zara.com/pl/pl/koszulka-z-nadrukiem-urodzinowym-p01716336.html",
+      "powiadomiono": false
+    },
+    {
+      "url": "https://www.zara.com/pl/pl/koszula-z-tkaniny-strukturalnej-z-haftowanymi-kwiatami-p04786510.html",
+      "rozmiar": "86",
+      "nazwa": "https://www.zara.com/pl/pl/koszula-z-tkaniny-strukturalnej-z-haftowanymi-kwiatami-p04786510.html",
+      "powiadomiono": false
+    },
+    {
+      "url": "https://www.zara.com/pl/pl/spioszki-w-kratke-vichy-z-kołnierzykiem-bebe-p04786576.html",
+      "rozmiar": "86",
+      "nazwa": "https://www.zara.com/pl/pl/spioszki-w-kratke-vichy-z-kołnierzykiem-bebe-p04786576.html",
       "powiadomiono": false
     }
   ]
