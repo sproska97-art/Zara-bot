@@ -1,5 +1,5 @@
 {
-  "offset": 898939703,
+  "offset": 898939706,
   "produkty": [
     {
       "url": "https://www.zara.com/pl/pl/body-z-haftowanymi-kwiatami-p04493561.html",
@@ -29,7 +29,7 @@
       "url": "https://www.zara.com/pl/pl/spioszki-z-haftem-p00340556.html",
       "rozmiar": "86",
       "nazwa": "https://www.zara.com/pl/pl/spioszki-z-haftem-p00340556.html",
-      "powiadomiono": false
+      "powiadomiono": true
     },
     {
       "url": "https://www.zara.com/pl/pl/koszulka-z-nadrukiem-urodzinowym-p01716336.html",
@@ -47,6 +47,24 @@
       "url": "https://www.zara.com/pl/pl/spioszki-w-kratke-vichy-z-kołnierzykiem-bebe-p04786576.html",
       "rozmiar": "86",
       "nazwa": "https://www.zara.com/pl/pl/spioszki-w-kratke-vichy-z-kołnierzykiem-bebe-p04786576.html",
+      "powiadomiono": false
+    },
+    {
+      "url": "https://www.zara.com/pl/pl/body-w-kratke-vichy-z-haftowanymi-kwiatami-p04786505.html",
+      "rozmiar": "86",
+      "nazwa": "BODY W KRATKĘ VICHY Z HAFTOWANYMI KWIATAMI",
+      "powiadomiono": false
+    },
+    {
+      "url": "https://www.zara.com/pl/pl/body-z-kołnierzykiem-bebe-w-kratke-vichy-p04805655.html",
+      "rozmiar": "86",
+      "nazwa": "https://www.zara.com/pl/pl/body-z-kołnierzykiem-bebe-w-kratke-vichy-p04805655.html",
+      "powiadomiono": false
+    },
+    {
+      "url": "https://www.zara.com/pl/pl/koszulka-z-haftowanym-kołnierzykiem-p04805651.html",
+      "rozmiar": "86",
+      "nazwa": "https://www.zara.com/pl/pl/koszulka-z-haftowanym-kołnierzykiem-p04805651.html",
       "powiadomiono": false
     }
   ]
