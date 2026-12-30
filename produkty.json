@@ -1,5 +1,5 @@
 {
-  "offset": 898939696,
+  "offset": 898939701,
   "produkty": [
     {
       "url": "https://www.zara.com/pl/pl/body-z-haftowanymi-kwiatami-p04493561.html",
@@ -11,6 +11,30 @@
       "url": "https://www.zara.com/pl/pl/koszulka-z-guzikami-p04424113.html",
       "rozmiar": "M",
       "nazwa": "KOSZULKA Z GUZIKAMI",
+      "powiadomiono": false
+    },
+    {
+      "url": "https://www.zara.com/pl/pl/długa-sukienka-z-poduszkami-na-ramionach-i-marszczeniami-p01758731.html",
+      "rozmiar": "M",
+      "nazwa": "https://www.zara.com/pl/pl/długa-sukienka-z-poduszkami-na-ramionach-i-marszczeniami-p01758731.html",
+      "powiadomiono": false
+    },
+    {
+      "url": "https://www.zara.com/pl/pl/pikowana-kurtka-z-łaczonych-materiałow-z-efektem-futra-p08372239.html",
+      "rozmiar": "L",
+      "nazwa": "https://www.zara.com/pl/pl/pikowana-kurtka-z-łaczonych-materiałow-z-efektem-futra-p08372239.html",
+      "powiadomiono": false
+    },
+    {
+      "url": "https://www.zara.com/pl/pl/spioszki-z-haftem-p00340556.html",
+      "rozmiar": "86",
+      "nazwa": "https://www.zara.com/pl/pl/spioszki-z-haftem-p00340556.html",
+      "powiadomiono": false
+    },
+    {
+      "url": "https://www.zara.com/pl/pl/koszulka-z-nadrukiem-urodzinowym-p01716336.html",
+      "rozmiar": "86",
+      "nazwa": "https://www.zara.com/pl/pl/koszulka-z-nadrukiem-urodzinowym-p01716336.html",
       "powiadomiono": false
     }
   ]
